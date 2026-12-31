@@ -4,7 +4,7 @@
 
 // ------------------------------------ Some vars... ------------------------------------ //
 
-var WWW = ( /localhost\//.test(document.location) ? 'http://localhost/www.b2bweb.fr/' : 'http://www.b2bweb.fr/' ),
+var WWW = ( /localhost\//.test(document.location) ? 'http://localhost/julienweb.fr/' : 'https://julienweb.fr/' ),
     H    = $(window).height(), // Viewport dimensions
     W    = $(window).width();
 

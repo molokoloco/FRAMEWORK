@@ -5,7 +5,7 @@
     // Live fiddle : http://jsfiddle.net/molokoloco/Ra288/
     // Github : https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.colonize.js
     //          https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.colonize.css
-    // Infos : http://www.b2bweb.fr/molokoloco/jquery-colonize-plugin-in-between-titles-multicols-paragraphes-with-css3/
+    // Infos : https://julienweb.fr/bonus/#jquery-colonizr
     
     // Updated new version V0.9 :
     // https://github.com/molokoloco/jquery.plugins/jquery.colonizr.js

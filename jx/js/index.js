@@ -1,6 +1,6 @@
 /*
 	// SlidR - copyleft Molokoloco 2011 - Version alpha 1.2
-	// Demo : http://www.b2bweb/bonus/jx/
+	// Demo : https://julienweb.fr/bonus/jx/
 	// The sources here : https://github.com/molokoloco/FRAMEWORK/tree/master/jx/
 */
 
@@ -26,7 +26,7 @@ $(document).ready(function() {
 		startH = getHash(), // #1 , we got a page ?
 		currentZoom = 1.0,
 		title = $slides.eq(0).find('h1:first').text();
-		url = 'http://www.b2bweb.fr/bonus/jx/'; //window.document.location.href;
+		url = 'https://julienweb.fr/bonus/jx/'; //window.document.location.href;
 	
 	if (startH > 0) // Once setup is done, go to wanted slide
 		setTimeout(function() {

@@ -1,10 +1,10 @@
 /*!
-	// Wallified -  http://www.b2bweb/wall/
+	// Wallified -  https://julienweb.fr/bonus/#scroll-wall
 	// Copyleft Molokoloco 2010
 	// Version alpha 0.5
 
-	// Original JS http://www.b2bweb/wall/js/jquery.wall.js
-	// The sources here : http://www.b2bweb.fr/wp-content/uploads/wall-by-molokoloco.zip // Certainly bugged one and so on.. V0.3
+	// Original JS https://github.com/molokoloco/FRAMEWORK/blob/master/wall/js/jquery.wall.js
+	// The sources here : https://github.com/molokoloco/FRAMEWORK/tree/master/wall // Certainly bugged one and so on.. V0.3
 */
 
 // Debug tool !

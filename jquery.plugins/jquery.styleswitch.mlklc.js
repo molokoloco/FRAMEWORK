@@ -5,7 +5,7 @@
     // Add Or Switch Stylesheet
     
         // Ressources :
-            * Source here : http://home.b2bweb.fr/js/jquery.style.js
+            * Source here : https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.styleswitch.mlklc.js
             * Official : http://plugins.jquery.com/project/AddOrSwitchStylesheet
             * Use cookie manager from : http://plugins.jquery.com/project/cookie 
             

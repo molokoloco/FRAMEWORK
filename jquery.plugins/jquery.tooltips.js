@@ -5,7 +5,7 @@
 
         Demo : http://jsfiddle.net/molokoloco/E3DbT/
         Download : https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.tooltips.js
-        Blog : http://www.b2bweb.fr/molokoloco/jquery-default-plugin/
+        Blog : https://julienweb.fr/bonus/#jquery-default-plugin
 
     Sources code examples (jQuery Plugins Patterns Boilerplates) :
 
@@ -25,7 +25,7 @@
 
     <a href="#" id="link1" class="tooltips" title="It's a test">Tooltip 1</a> !<br />
     <a href="#" id="link2" class="tooltips" title="Click to update">Tooltip 2</a> !<br />
-    <a href="#" class="tooltips" data-url="http://www.b2bweb.fr/_COURS/api.php?id=link2">Tooltip AJAX</a> !<br />
+    <a href="#" class="tooltips" data-url="https://example.com/api.php?id=link2">Tooltip AJAX</a> !<br />
     <a href="https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.tooltips.js" class="tooltips">https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.tooltips.js</a> !<br />
     <hr />
     <a href="javascript:void(0);" id="remove">Remove Tooltip n°2</a>

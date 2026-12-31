@@ -1,7 +1,7 @@
 /*
     jQuery.viewport.JS
     Window viewport "screen to thumbs" scrolling navigator
-    GPL/MIT/Copyleft - @molokoloco 2011 - http://b2bweb.fr
+    GPL/MIT/Copyleft - @molokoloco 2011 - https://julienweb.fr
 
     * Live JS Fiddle démo : http://jsfiddle.net/molokoloco/Atj8Z/
     * Sources : https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.viewport.js
@@ -18,8 +18,8 @@
 
     Firstly it was implemented in a (larger) code here :
 
-        - Infos : http://www.b2bweb.fr/molokoloco/my-book-readr-v1-12-html5-jquery-polished-page-as-a-book-reader/
-        - Demo : http://www.b2bweb.fr/bonus/piratons-la-democratie.html
+        - Infos : https://julienweb.fr/bonus/#my-book-readr
+        - Demo : https://julienweb.fr/pirate/
         - Sources : https://github.com/molokoloco/My-Book-ReadR/
 */
 

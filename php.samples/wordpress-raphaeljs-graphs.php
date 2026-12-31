@@ -3,7 +3,7 @@
 // Remixed by @molokoloco 2010 from http://raphaeljs.com
 //
 // This file is not garanted to work as-this... but it's easy to try ;)
-// Example here : http://www.b2bweb.fr/graphs/
+// Example here : https://julienweb.fr/bonus/#graphs
 //
 // Put this file into your Wordpress template directory 
 // and create a page in your administration
@@ -96,12 +96,12 @@ p.legende {
 	margin:10px 0;
 }
 </style>
-<script src="http://www.b2bweb.fr/js/jquery.min.js" type="text/javascript" charset="utf-8"></script>
-<script src="http://www.b2bweb.fr/js/raphael-min.js" type="text/javascript" charset="utf-8"></script>
+<script src="https://code.jquery.com/jquery-1.12.4.min.js" type="text/javascript" charset="utf-8"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/raphael/2.1.4/raphael-min.js" type="text/javascript" charset="utf-8"></script>
 <script type="text/javascript" charset="utf-8">
 	/*
 	Demo of Raphaël (http://raphaeljs.com) — JavaScript Vector Library
-	Remixed by molokoloco 07/2010 - http://b2bweb.fr
+	Remixed by molokoloco 07/2010 - https://julienweb.fr
 	*/
 	
 	var db = function(x) { if (('console' in window) && ('firebug' in console)) console.log(x); }
@@ -281,7 +281,7 @@ p.legende {
 		<div class="p-head"><h1>Tags connexions between random articles</h1></div>
 		<div class="p-con justify">
 			<div id="holder"></div>
-			<p class="legende">Clic Titles to drag, double clic to open<!--. <a href="http://www.b2bweb.fr/graphs/">Refresh view</a>--> - <a href="http://www.b2bweb.fr/molokoloco/canvas-wordpress-experiment-with-raphael-js/" target="_blank">Read more</a> / <a href="http://www.b2bweb.fr/wp-content/uploads/graphs.php_.txt" target="_blank">Download</a><br />
+			<p class="legende">Clic Titles to drag, double clic to open<!--. <a href="https://julienweb.fr/bonus/#graphs">Refresh view</a>--> - <a href="https://julienweb.fr/bonus/#graphs" target="_blank">Read more</a> / <a href="https://github.com/molokoloco/FRAMEWORK/blob/master/php.samples/wordpress-raphaeljs-graphs.php" target="_blank">Download</a><br />
 			Canvas Test by molokoloco 2010 with <a href="http://raphaeljs.com/" target="_blank">http://raphaeljs.com</a></p>
 		</div>
 	</div>

@@ -15,9 +15,9 @@
                 xmlUrl="http://feeds.feedburner.com/ajaxian" htmlUrl="http://ajaxian.com"/>
             <outline text="All Facebook" title="All Facebook" type="rss"
                 xmlUrl="http://feeds.feedburner.com/allfacebook" htmlUrl="http://www.allfacebook.com"/>
-            <outline text="b2bweb.fr - Work Wild Web @ BornToBeWeb"
-                title="b2bweb.fr - Work Wild Web @ BornToBeWeb"
-                type="rss" xmlUrl="http://feeds.feedburner.com/b2bweb" htmlUrl="http://www.b2bweb.fr"/>
+            <outline text="JulienWeb.fr"
+                title="JulienWeb.fr"
+                type="rss" xmlUrl="https://julienweb.fr/feed/" htmlUrl="https://julienweb.fr"/>
             <outline text="Blog de Stéphane Bortzmeyer"
                 title="Blog de Stéphane Bortzmeyer" type="rss"
                 xmlUrl="http://www.bortzmeyer.org/feed.atom" htmlUrl="http://www.bortzmeyer.org/"/>

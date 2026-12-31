@@ -4,7 +4,7 @@
 /*
     // Pixel polished jQuery & CSS3 analogue clock
     // by @molokoloco 08/10/2011
-    // Infos : http://www.b2bweb.fr/molokoloco/pixels-polished-jquery-css3-analogue-clock/
+    // Infos : https://julienweb.fr/bonus/#jquery-analogueclock
     // jsFiddle : http://jsfiddle.net/molokoloco/ajcRz/
 
     // HTML

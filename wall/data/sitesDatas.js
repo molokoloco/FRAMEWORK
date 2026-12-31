@@ -181,7 +181,6 @@ var SITES = [
 	]}, {title: 'OUTILS', data : [
 	{href:'http://www.allocine.fr', result:'http://www.allocine.fr/recherche/?motcle={R}', tips:'Cinéma, DVD, Séries TV et VOD', title:'<strong>Allocine</strong>'},
 	{href:'http://www.programme-tv.net/programme/toutes-les-chaines/', result:'http://www.programme-tv.net/rechercher-programmes/{R}/', tips:'Programme télé de toutes les chaines françaises avec Télé Loisirs', title:'ProgrammeTV'},
-	{href:'http://proxy.b2bweb.fr', result:'', tips:'Proxy de surf anonyme', title:'Anonyme'},
 	{href:'http://www.bing.com/maps/explore/', result:'http://www.bing.com/maps/explore/#5003/0.6002=q:{R}', tips:'Bing Map Explorer', title:'BingMaps'},
 	{href:'http://www.bugmenot.com', result:'http://www.bugmenot.com/view/{R}', tips:'Trouver et partager des logins pour les sites qui obligent à s\'enregistrer', title:'BugMeNot'},
 	{href:'http://shopping.kelkoo.fr', result:'http://shopping.kelkoo.fr/ctl/do/search?siteSearchQuery={R}', tips:'Comparateur de prix', title:'Kelkoo'},

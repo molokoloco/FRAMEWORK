@@ -169,11 +169,11 @@ function getJsonFromFeed($feedUrl, $start=0, $offset=15, $size=800) {
 // Get infinite post items from inside my wordpress blog... >>> Check ./wordpress2json.php (copy)
 function getJsonFromWordpress($page) {
 
-	if (!function_exists('curl_init')) return utf8_decode(file_get_contents('http://www.b2bweb.fr/wordpress2json/page/'.$page.'/'));
+	if (!function_exists('curl_init')) return utf8_decode(file_get_contents('https://example.com/wordpress2json/page/'.$page.'/'));
 
 	$ch = curl_init();
 	curl_setopt($ch, CURLOPT_USERAGENT, 'Mozilla/5.0 (X11; U; Linux i686; en-US; rv:1.9.0.10) Gecko/2009042523 Ubuntu/8.10 (intrepid) Firefox/3.0.11');
-	curl_setopt($ch, CURLOPT_URL, 'http://www.b2bweb.fr/wordpress2json/page/'.$page.'/');
+	curl_setopt($ch, CURLOPT_URL, 'https://example.com/wordpress2json/page/'.$page.'/');
 	curl_setopt($ch, CURLOPT_COOKIEJAR, tempnam('/tmp', 'CURLCOOKIE'));
 	curl_setopt($ch, CURLOPT_FOLLOWLOCATION, true); // ini_set('safe_mode', 0) or comment with a @
 	curl_setopt($ch, CURLOPT_MAXREDIRS, 2);

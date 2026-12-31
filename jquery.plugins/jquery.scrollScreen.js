@@ -5,7 +5,7 @@
     // Live fiddle : http://jsfiddle.net/molokoloco/XK3t5/
     // Github : https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.scrollScreen.js
     //          https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.scrollScreen.css
-    // Infos : http://www.b2bweb.fr/molokoloco/jquery-scrollview-viewport-scroll-and-screen-vertical-helper
+    // Infos : https://julienweb.fr/bonus/#jquery-scrollview
 
     // Made another(older) plugin here : http://jsfiddle.net/molokoloco/Atj8Z/
 

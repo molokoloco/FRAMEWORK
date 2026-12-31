@@ -2,7 +2,7 @@
     jQuery $.textGradient() ReadR V0.2 - remix by @molokoloco 2011
     Demo : http://jsfiddle.net/molokoloco/23RAr/
     Git  : https://github.com/molokoloco/FRAMEWORK/blob/master/jquery.plugins/jquery.textGradient.js
-    Blog : http://www.b2bweb.fr/molokoloco/beeline-reader-lire-plus-vite-et-reduire-les-erreurs/
+    Blog : https://julienweb.fr/bonus/#jquery-textgradient
 
     "Save Time. Save Your Eyes. Read With BeeLine."
     Original idea from http://beelinereader.com

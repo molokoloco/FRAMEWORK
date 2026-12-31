@@ -1,7 +1,7 @@
 /*
     // Pixel polished jQuery & CSS3 Analogue Clock plugin V2.1
     // by @molokoloco 10/10/2011 - 
-    // Infos : http://www.b2bweb.fr/molokoloco/pixels-polished-jquery-css3-analogue-clock/
+    // Infos : https://julienweb.fr/bonus/#jquery-analogueclock
     // Demo : http://jsfiddle.net/molokoloco/V2rFN/
 
     // HTML

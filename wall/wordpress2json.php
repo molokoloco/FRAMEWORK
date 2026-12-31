@@ -75,7 +75,7 @@ function getWorpressPost() {
 	
 	if ($paged > 0 && count($posts) < 2) return utf8_encode('[{"message":"no more"}]');
 	elseif (count($posts) < 2) return utf8_encode('[{"message":"We found no item in this feed... "}]');
-	else return utf8_encode('[{"link":"'.$WWW.'", "title":"Work Wild Web @ b2bWeb.fr", "description":"Watching the Web... Coding, Politics and Geekness pleasure..."},'.implode(',', $posts).']');
+	else return utf8_encode('[{"link":"'.$WWW.'", "title":"Work Wild Web @ julienweb.fr", "description":"Watching the Web... Coding, Politics and Geekness pleasure..."},'.implode(',', $posts).']');
 
 }
 

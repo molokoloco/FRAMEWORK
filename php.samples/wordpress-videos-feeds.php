@@ -2,7 +2,7 @@
 // Remixed by @molokoloco 2011 from http://simplepie.org
 //
 // This file is not garanted to work as-this... but it's easy to try ;)
-// Example here : http://www.b2bweb.fr/videos/
+// Example here : https://web.archive.org/web/20120729074723/http://www.b2bweb.fr/videos/
 // Put this file into your Wordpress template directory 
 // and create a page in your administration
 // The name "Videos" (below) must appear in template pages list...
@@ -15,7 +15,7 @@ Template Name: Videos
 ### ini_set('error_reporting', E_ALL & ~E_NOTICE); // Wana debug ?
 ### ini_set('display_errors', 'on');
 
-$WWW = get_option('home'); // http://www.b2bweb.fr/
+$WWW = get_option('home'); // https://julienweb.fr/
 $ROOT = '/home/b2bweb/www/'; // Define UNIX site root-path (to the dir where your want files to be processed)
 $cacheBase = $ROOT.'cache/';
 ### if (!is_dir($cacheBase)) mkdir($cacheBase, 0777);

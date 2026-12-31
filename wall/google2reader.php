@@ -10,7 +10,7 @@ $feedUrl = getFeed();
 <head> 
 	<meta charset="utf-8">
 	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-	<title>Wall [<?=(isset($feedUrl) ? htmlentities($feedUrl) : 'Work Wild Web @ b2bWeb.fr');?>]</title> 
+	<title>Wall [<?=(isset($feedUrl) ? htmlentities($feedUrl) : 'Work Wild Web @ julienweb.fr');?>]</title> 
 	<meta http-equiv="WebDev" content="^Work In Progress^ By molokoloco 2010"/>
 	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
 	<!--<meta name="viewport" content="width=device-width; initial-scale=1.0;" /> // setted by jQMob -->
@@ -20,7 +20,7 @@ $feedUrl = getFeed();
 	<link rel="shortcut icon" type="image/x-icon" href="<?=$WWW;?>favicon.ico" />
 	<link rel="apple-touch-icon" href="<?=$WWW;?>img/apple-touch-icon.png"/>
 	<link rel="image_src" href="<?=$WWW;?>img/preview.jpg"/>
-	<link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="http://feeds.feedburner.com/b2bweb" />
+	<link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="https://julienweb.fr/feed/" />
 	<link rel="stylesheet" href="<?=$WWW;?>css/jquery.mobile-1.0a2.min.css" />
 	<link rel="stylesheet" href="<?=$WWW;?>css/wall.css" />
 </head>

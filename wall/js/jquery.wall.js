@@ -1,13 +1,13 @@
 /*!
-	// Wallify -  http://www.b2bweb/wall/
+	// Wallify -  https://julienweb.fr/bonus/#scroll-wall
 	// Copyleft Molokoloco 2010
 	// Version alpha 0.81
 
 	// This is not a "really" a jQuery Plugin... i have to much HTML and CSS dependency..
 	// ...and i don't even know where this app goes...
 
-	// Original JS http://www.b2bweb/wall/js/jquery.wall.js
-	// The sources here : http://www.b2bweb.fr/wp-content/uploads/wall-by-molokoloco.zip // Certainly bugged one and so on.. V0.3
+	// Original JS https://github.com/molokoloco/FRAMEWORK/blob/master/wall/js/jquery.wall.js
+	// The sources here : https://github.com/molokoloco/FRAMEWORK/tree/master/wall // Certainly bugged one and so on.. V0.3
 */
 
 // Debug tool !
@@ -34,10 +34,10 @@ var escapeURI = function(url) { if (encodeURIComponent) return encodeURIComponen
 			
 			// Public
 			options =  $.extend({
-				defaultFeed		: 'http://feeds.feedburner.com/b2bweb', // Feed
+				defaultFeed		: 'https://julienweb.fr/feed/', // Feed
 				inputFeed		: 'input#url', // Feed URL input
 				divLoading		: 'div#loading',
-				baseAppUrl 		: '', //'http://www.b2bweb.fr/wall/',
+				baseAppUrl 		: '', //'https://example.com/wall/',
 				provider		: './feed2json.php', // PHP SimplePie Feed parser
 				colorArr		: $.xcolor && $.xcolor.monochromatic('#0099CC') || ['#0099CC', '#0099BB'], // Monochromatic array of colors
 				colWidth		: 122, // Pixels
